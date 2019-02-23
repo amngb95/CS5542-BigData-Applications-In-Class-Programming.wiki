@@ -43,6 +43,10 @@ The below Screenshot is for Chair Category:
 
 ![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab1/Documents/Lamp.PNG)
 
+# Image Statistics
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab1/Documents/ImageStastics.PNG)
+
 # Scale Invariant Feature Transform
 Applied the Sift Technique on the Extracted Images and results will look like below 
 
