@@ -62,6 +62,12 @@ Applied the Sift Technique on the Extracted Images and results will look like be
 
 # Youtube Video
 
+https://www.youtube.com/watch?v=KuiiGK-rEpo&feature=youtu.be
+
+# Conclusion
+
+Finally NLP Techniques(Lemmitization and Tokenization) and Extracting the Features from Images using SIFT has been Implemented
+
 
 
 
