@@ -30,6 +30,26 @@ In Images path there are 248 Images and captions are generated for all those ima
 
 ![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Captions2.PNG)
 
+# Accuracy
+Code for Blue Accuracy :
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Blue.PNG)
+
+Code for Cider Accuracy :
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Cider.PNG)
+
+Code for Meteor Accuracy :
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Meteor.PNG)
+
+Code for Rouge Accuracy :
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Rouge.PNG)
+
+Accuracy of captions are calculated based on the Image captions what we got from show and tell Generator and the captions generated from Flickr8k  of my dataset
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/LabAssignments/Lab2/Documents/Accuracy_Output.jpeg)
+
 # Conclusion :
 Finally Captions are Generated are all Images and Accuracy also calculated for the Images captions in Bleu,Metor,Rouge,cider
 
