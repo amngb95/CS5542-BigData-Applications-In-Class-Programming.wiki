@@ -7,6 +7,7 @@
 * Perform the Dimensionality Reduction
 * Apply K-means Clustering and visualize the group dataset
 
+
 ![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP8/Documents/Change_of_Categories.PNG)
 
 
