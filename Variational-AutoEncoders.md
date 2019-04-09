@@ -7,3 +7,12 @@
 * Plot the reconstruction loss.
 * Hidden layers are changed in Network Architecture.
 
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot4.png)
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot5.png)
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot1.png)
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot2.png)
+
+![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot3.png)
