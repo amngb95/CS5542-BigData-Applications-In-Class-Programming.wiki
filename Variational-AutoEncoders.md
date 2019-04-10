@@ -5,7 +5,7 @@
 # Objectives 
 * Changed the Hyperparameters Epochs(50 to 20) and BatchSize(5000 to 4500).
 * Plot the reconstruction loss.
-* Hidden layers are changed in Network Architecture.
+* Hidden layers are changed in Network Architecture for both Encoders and Decoders()
 
 ![](https://github.com/amngb95/CS5542-BigData-Applications-In-Class-Programming/blob/master/ICP'S/ICP9/Documents/Screenshot4.png)
 
